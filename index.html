@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>켄다마 1차시 활동지</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Zen+Maru+Gothic:wght@700;900&display=swap">
+<style>
+:root{--ink:#17324a;--soft:#4c6478;--line:#c9d8e3;--bg:#eef4f8;--card:#fff;--red:#c92a24;--wood:#e6bd84;--wood2:#a9753a;--sky:#2f6f97;--skybg:#dcebf4;--ok:#1f7a4d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.65 "Noto Sans KR","Noto Sans CJK KR",sans-serif;word-break:keep-all}
+[lang=ja]{font-family:"Zen Maru Gothic","Noto Sans JP","Noto Sans CJK JP",sans-serif;font-weight:900}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:4px solid #f0a500;outline-offset:2px}
+header{background:var(--sky);color:#fff;padding:28px 0 30px}header .wrap{padding:0 20px}
+.wrap{max-width:1040px;margin:0 auto}
+header .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;justify-content:space-between}
+h1{margin:0;font-size:clamp(30px,5vw,44px);line-height:1.25;font-weight:900}
+h1 span{display:block;font-size:20px;font-weight:700}
+.who{display:flex;gap:12px;flex-wrap:wrap}
+.who label{font-weight:700;font-size:16px}
+.who input{display:block;height:52px;border:0;border-radius:10px;padding:0 14px;color:var(--ink);background:#fff;font-weight:700}
+#num{width:92px}#name{width:170px}
+main{padding:24px 20px 60px}
+section{background:var(--card);border-radius:18px;padding:26px;margin-bottom:20px}
+h2{margin:0 0 6px;font-size:26px;line-height:1.35;font-weight:900}
+h2 b{color:var(--red);margin-right:8px}
+h3{margin:0;font-size:22px;line-height:1.35}
+p{margin:0 0 12px;max-width:44em}
+.sub{color:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+@media(max-width:720px){.two{grid-template-columns:minmax(0,1fr)}section{padding:20px}}
+svg{display:block;width:100%;max-height:360px}
+.skill .two{align-items:start}details h3{display:none}
+ol.how{margin:14px 0 0;padding:0 0 0 28px}ol.how li{margin-bottom:8px}ol.how li::marker{font-weight:900;color:var(--red)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.btn{min-height:56px;border-radius:12px;border:2px solid var(--line);background:#fff;padding:8px 16px;font-weight:700}
+.btn:active{transform:translateY(2px)}
+.btn[lang=ja]{font-size:22px}
+.btn.fill{background:var(--sky);border-color:var(--sky);color:#fff}
+.btn:disabled{opacity:.45;cursor:default}
+.msg{min-height:1.7em;margin:12px 0 0;font-weight:700}
+.good{color:var(--ok)}.bad{color:var(--red)}
+.skill+.skill{border-top:2px solid var(--line);margin-top:30px;padding-top:28px}
+.goal{display:inline-block;background:var(--skybg);border-radius:10px;padding:6px 14px;font-weight:700;margin:10px 0 0}
+.stage{background:var(--skybg);border-radius:16px;padding:8px}
+.pips{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin:14px 0 6px}
+.pip{aspect-ratio:1;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:16px;line-height:1;font-style:normal}
+.pip.o{background:var(--red);border-color:var(--red);color:#fff}.pip.x{background:#e4eaef;color:var(--soft)}
+.tap{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tap button{min-height:92px;border:0;border-radius:16px;font-weight:700;font-size:17px;line-height:1.3}
+.tap button span{display:block;font-size:27px}
+.yes{background:var(--red);color:#fff}.no{background:#d5dfe7}
+.tap button:active{transform:scale(.98)}
+.stat{display:flex;flex-wrap:wrap;gap:4px 24px;margin:12px 0 0;font-variant-numeric:tabular-nums}
+.stat b{font-size:22px}
+.mini{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.mini .btn{min-height:48px;font-size:16px}
+details{border:2px solid var(--line);border-radius:14px;margin-top:16px}
+summary{padding:16px 20px;font-weight:900;font-size:20px;cursor:pointer}
+details .in{padding:4px 20px 24px}
+.checks{list-style:none;margin:12px 0;padding:0}
+.checks label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;cursor:pointer}
+input[type=checkbox]{width:26px;height:26px;flex:none;margin:2px 0 0;accent-color:var(--red)}
+.lab{font-weight:700}
+video{width:100%;max-height:420px;background:#0d1d2b;border-radius:12px;margin-top:14px}
+.pick{display:inline-flex;align-items:center;min-height:56px;padding:8px 22px;border-radius:12px;background:var(--sky);color:#fff;font-weight:700;cursor:pointer}
+.pick:focus-within{outline:4px solid #f0a500}
+.pick input{position:absolute;opacity:0;width:1px;height:1px}
+.paper{border:2px solid var(--line);border-radius:12px;padding:16px;margin:8px 0 12px;white-space:pre-wrap;overflow-wrap:anywhere;user-select:text}
+.safe{background:#fdf1f0;border-radius:14px;padding:14px 20px;margin-top:16px}
+.safe ul{margin:4px 0 0;padding-left:22px}
+footer{text-align:center}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1><span>생활 일본어 · 켄다마 1차시</span><span lang="ja" style="display:inline;font-size:inherit">おおざら</span>에 도전</h1>
+<div class="who"><label>번호<input id="num" inputmode="numeric" autocomplete="off" maxlength="3"></label><label>이름<input id="name" autocomplete="off" maxlength="20"></label></div>
+</div></header>
+<main class="wrap" id="main"></main>
+<script>
+const L={"n": 1, "quiz": false, "core": ["big"], "extra": [], "goal": {"big": {"mode": "streak", "n": 10, "txt": "목표: 10회 연속 성공"}}, "practiceTitle": "1단계 기술 연습: 큰컵", "practiceSub": "둘이 짝이 되어 연습합니다. 한 사람이 도전하면 친구가 결과를 눌러 줍니다.", "shoot": ["도전하는 사람의 몸 전체와 켄다마가 화면에 들어오게 섭니다.", "시작할 때 기술 이름을 일본어로 크게 말합니다.", "큰컵 10회 연속에 도전하고, 끊기지 않게 한 영상으로 찍습니다.", "10회가 되지 않으면 가장 잘된 도전 영상을 고릅니다."]};
+const S={
+ big:{ja:'おおざら',ko:'큰컵',rot:-90,rest:[0,-77],grip:[0,24],gripTxt:'컵 잡기: 엄지와 검지로 손잡이를 잡고, 중지와 약지는 작은컵에 얹습니다.',
+  how:['큰컵이 위를 보게 잡고, 공이 흔들리지 않을 때까지 기다립니다.','무릎을 굽혔다 펴면서 공을 똑바로 위로 띄웁니다.','공 아래에 큰컵을 갖다 댄다는 느낌으로 받습니다.','받는 순간 무릎을 살짝 굽힙니다.']},
+ small:{ja:'こざら',ko:'작은컵',rot:90,rest:[0,-75],grip:[0,24],gripTxt:'컵 잡기에서 손목을 돌려 작은컵이 위를 보게 합니다. 중지와 약지는 큰컵을 받칩니다.',
+  how:['작은컵이 위를 보게 잡고, 공을 멈춥니다.','큰컵과 똑같이 무릎으로 공을 띄웁니다.','큰컵보다 좁으니 공을 끝까지 보면서 받습니다.','받는 순간 무릎을 살짝 굽힙니다.']},
+ bottom:{ja:'ちゅうざら',ko:'바닥컵',rot:180,rest:[0,-150],grip:[0,24],gripTxt:'컵 잡기에서 손목을 돌려 바닥컵이 위를 보게 합니다.',
+  how:['바닥컵이 위를 보게 잡고, 공을 멈춥니다.','받는 자리가 높으니 공을 조금 더 높이 띄웁니다.','컵이 기울지 않게 하고 공 아래로 넣습니다.','받는 순간 무릎을 살짝 굽힙니다.']},
+ candle:{ja:'ろうそく',ko:'촛대',rot:180,rest:[0,-150],grip:[0,-44],gripTxt:'촛불 잡기: 뾰족한 끝이 아래를 보게 하고, 그 부분을 엄지·검지·중지로 잡습니다.',
+  how:['뾰족한 부분을 세 손가락으로 잡고, 공을 멈춥니다.','공을 똑바로 위로 당겨 띄웁니다.','바닥컵으로 공을 받습니다.','초에 불을 켠 모양이 되면 성공입니다.']},
+ spike:{ja:'とめけん',ko:'꼬치',rot:0,rest:[0,-46],grip:[0,34],gripTxt:'꼬치 잡기: 줄이 바닥컵에 닿지 않게 몸통을 비스듬히 잡습니다.',
+  how:['손잡이를 비스듬히 세우고, 공을 완전히 멈춥니다.','공이 돌지 않게 똑바로 위로 띄웁니다.','공의 구멍이 어디 있는지 봅니다.','세게 찌르지 말고, 구멍에 꼬치를 갖다 댄다는 느낌으로 넣습니다.']}
+};
+const KEY='kendama-lesson-'+L.n, NAMEKEY='kendama-student';
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const load=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return {}}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let D=Object.assign({c:{},chk:{},txt:{}},load(KEY)), P=load(NAMEKEY);
+const put=()=>{save(KEY,D);paper()};
+const ja=t=>`<span lang="ja">${t}</span>`;
+
+const BODY=`<path d="M-6 0L-3-64Q0-72 3-64L6 0Z" fill="var(--wood)" stroke="var(--wood2)" stroke-width="2"/>
+<path d="M-8 10L-10 84L-15 90L-10 96L-18 121Q0 114 18 121L10 96L15 90L10 84L8 10Z" fill="var(--wood)" stroke="var(--wood2)" stroke-width="2" stroke-linejoin="round"/>
+<path d="M-44-24C-22-9 20-9 46-30Q38 0 46 30C20 9-22 9-44 24Q-37 0-44-24Z" fill="#f0d2a6" stroke="var(--wood2)" stroke-width="2" stroke-linejoin="round"/>`;
+function stage(id){const s=S[id];return `<svg viewBox="${Math.abs(s.rot)===180?"-150 -200 300 370":"-150 -122 300 292"}" role="img" aria-label="${s.ko}으로 공을 받는 모습">
+<g transform="rotate(${s.rot})">${BODY}<ellipse cx="${s.grip[0]}" cy="${s.grip[1]}" rx="19" ry="15" fill="none" stroke="var(--sky)" stroke-width="3" stroke-dasharray="5 4"/></g>
+<path class="str" fill="none" stroke="#5b7384" stroke-width="2"/><g class="ball"><circle r="31" fill="var(--red)"/><circle cx="-10" cy="-11" r="7" fill="#fff" opacity=".45"/></g>
+<text x="-140" y="160" font-size="14" font-weight="700" fill="var(--sky)">점선 = 잡는 곳</text></svg>`}
+function pose(el,s,t){const a=[24,128],b=s.rest,bx=Math.sin(Math.PI*t)*70,x=a[0]+(b[0]-a[0])*t+bx,y=a[1]+(b[1]-a[1])*t-Math.sin(Math.PI*t)*20;
+ $('.ball',el).setAttribute('transform',`translate(${x} ${y})`);
+ $('.str',el).setAttribute('d',`M0 0Q${x*.5+t*85} ${y*.5+t*70} ${x} ${y}`)}
+function toss(el,s,ok){const still=matchMedia('(prefers-reduced-motion:reduce)').matches;cancelAnimationFrame(el._r);
+ if(still){pose(el,s,ok?1:0);return}
+ const t0=performance.now();(function f(n){const k=Math.min(1,(n-t0)/480),e=1-(1-k)**3;
+  pose(el,s,ok?e:Math.sin(Math.PI*k)*.62);if(k<1)el._r=requestAnimationFrame(f)})(t0)}
+
+/* 기술 연습 */
+function skillHTML(id){const s=S[id],g=L.goal[id];return `<div class="skill" data-id="${id}">
+<div class="two"><div><h3>${ja(s.ja)} ${s.ko}</h3><p class="goal">${g.txt}</p>
+<ol class="how">${s.how.map(h=>`<li>${h}</li>`).join('')}</ol><p class="sub" style="margin-top:12px">${s.gripTxt}</p></div>
+<div><div class="stage">${stage(id)}</div><div class="pips" aria-hidden="true"></div>
+<div class="tap"><button class="yes" type="button"><span lang="ja">できた！</span>성공</button><button class="no" type="button"><span lang="ja">おしい！</span>실패</button></div>
+<p class="msg" aria-live="polite"></p><div class="stat"></div>
+<div class="mini"><button class="btn undo" type="button">한 번 되돌리기</button>${g.mode==='set'?'<button class="btn next" type="button">10번 다시 도전</button>':''}</div></div></div></div>`}
+function calc(id){const h=D.c[id]||[],g=L.goal[id];let r={tries:0,ok:0,best:0,cur:[],reached:false};
+ if(g.mode==='streak'){let n=0;h.forEach(v=>{n=v?n+1:0;r.best=Math.max(r.best,n)});r.n=n;r.tries=h.length;r.ok=h.filter(Boolean).length}
+ else{const sets=[[]];h.forEach(v=>v===2?sets.push([]):sets[sets.length-1].push(v));sets.forEach(a=>{const k=a.filter(Boolean).length;r.best=Math.max(r.best,k);r.ok+=k;r.tries+=a.length});r.cur=sets[sets.length-1];r.n=r.cur.filter(Boolean).length}
+ r.reached=r.best>=g.n;return r}
+function drawSkill(el){const id=el.dataset.id,g=L.goal[id],r=calc(id),full=g.mode==='set'&&r.cur.length>=10;
+ $('.pips',el).innerHTML=Array.from({length:10},(_,i)=>{if(g.mode==='streak')return `<i class="pip ${i<r.n?'o':''}"></i>`;const v=r.cur[i];return `<i class="pip ${v===1?'o':v===0?'x':''}">${v===1?'○':v===0?'×':''}</i>`}).join('');
+ $('.yes',el).disabled=$('.no',el).disabled=full;$('.undo',el).disabled=!(D.c[id]||[]).length;
+ const nx=$('.next',el);if(nx)nx.disabled=!r.cur.length;
+ $('.stat',el).innerHTML=g.mode==='streak'?`<span>지금 연속 <b>${r.n}</b>회</span><span>최고 연속 <b>${r.best}</b>회</span><span>전체 ${r.tries}번 중 ${r.ok}번 성공</span>`:`<span>이번 10번 중 <b>${r.n}</b>번 성공</span><span>최고 기록 <b>${r.best}</b>번</span>`;
+ const m=$('.msg',el),done=g.mode==='streak'?r.n>=g.n:r.n>=g.n;
+ m.className='msg '+(done?'good':'');
+ m.innerHTML=done?`${ja('やった！')} 목표를 이루었습니다. 이제 영상을 찍어 보세요.`:full?`${ja('もういっかい！')} 10번을 모두 썼습니다. 다시 도전해 보세요.`:''}
+function initSkill(el){const id=el.dataset.id,svg=$('svg',el);pose(svg,S[id],0);drawSkill(el);
+ const add=v=>{(D.c[id]=D.c[id]||[]).push(v);put();drawSkill(el)};
+ $('.yes',el).onclick=()=>{add(1);toss(svg,S[id],true)};$('.no',el).onclick=()=>{add(0);toss(svg,S[id],false)};
+ $('.undo',el).onclick=()=>{D.c[id].pop();put();drawSkill(el);pose(svg,S[id],0)};
+ const nx=$('.next',el);if(nx)nx.onclick=()=>{add(2);pose(svg,S[id],0)}}
+
+/* 화면 만들기 */
+let n=0;const H=t=>`<h2><b>${++n}</b>${t}</h2>`;
+const chk=(id,t)=>`<li><label><input type="checkbox" data-c="${id}"><span>${t}</span></label></li>`;
+const core=L.core.map(k=>S[k]), says=core.map(s=>ja(s.ja+'、いきます！')).join(' ');
+$('#main').innerHTML=
+`<section>${H(L.practiceTitle)}<p class="sub">${L.practiceSub}</p>
+<div class="safe"><b>시작하기 전에</b><ul><li>주변에 사람이 없는지 확인합니다.</li><li>켄다마를 사람에게 향하지 않습니다.</li><li>던지거나 세게 휘두르지 않습니다.</li></ul></div>
+<div style="margin-top:26px">${L.core.map(skillHTML).join('')}</div></section>`+
+(L.extra.length?`<section>${H('선택 도전: 촛대와 꼬치')}<p class="sub">두 기술의 목표를 이룬 사람이 고르는 도전입니다. 하지 않아도 활동지는 완성됩니다.</p>${L.extra.map(k=>`<details data-x="${k}"><summary>${ja(S[k].ja)} ${S[k].ko}</summary><div class="in">${skillHTML(k)}</div></details>`).join('')}</section>`:'')+
+`<section>${H('영상 찍기')}<p class="sub">태블릿의 카메라 앱으로 찍습니다. 친구가 찍어 줍니다.</p>
+<ul class="checks">${L.shoot.map((t,i)=>chk('s'+i,t)).join('')}</ul>
+<p>${says}</p>
+<label class="pick">찍은 영상 골라서 확인하기<input type="file" accept="video/*" id="vf"></label><p class="msg" id="vm" aria-live="polite"></p><video id="vv" controls playsinline hidden></video>
+<p class="sub">여기서는 확인만 합니다. 제출은 마지막 단계에서 패들렛에 합니다.</p></section>`+
+`<section>${H('패들렛에 올리기')}<div class="two" style="align-items:start"><div><p class="lab">제목</p><div class="paper" id="pt"></div><button class="btn fill" type="button" id="ct">제목 복사</button>
+<p class="lab" style="margin-top:20px">내용</p><div class="paper" id="pb"></div><button class="btn fill" type="button" id="cb">내용 복사</button><p class="msg" id="cm" aria-live="polite"></p></div>
+<ol class="how" style="margin-top:0"><li>활동지를 열었던 우리 반 패들렛으로 돌아갑니다.</li><li>내 이름 아래의 +를 누릅니다.</li><li>제목을 복사해 붙여 넣습니다.</li><li>활동지로 돌아와 내용도 복사해 붙여 넣습니다.</li><li>파일 첨부에서 찍은 영상을 고릅니다.</li><li>영상이 다 올라간 뒤에 게시를 누릅니다.</li><li>게시한 영상이 재생되는지 확인합니다.</li></ol></div></section>
+<footer><button class="btn" type="button" id="rs">기록을 지우고 처음부터</button><p class="sub" style="margin:10px auto 0">빌린 태블릿이라면, 주인 친구가 패들렛에 올린 뒤에 눌러 주세요.</p></footer>`;
+
+function paper(){if(!$('#pt'))return;const nm=[P.num&&P.num+'번',P.name].filter(Boolean).join(' ');
+ $('#pt').textContent=`[켄다마 ${L.n}차시] ${core.map(s=>`${s.ja}(${s.ko})`).join(' · ')}`;
+ const li=[];if(nm)li.push(nm);
+ [...L.core,...L.extra].forEach(k=>{const r=calc(k),g=L.goal[k];if(!r.tries&&L.extra.includes(k))return;
+  li.push(`${L.extra.includes(k)?'선택 도전 ':''}${S[k].ja}(${S[k].ko}): `+(g.mode==='streak'?`최고 연속 ${r.best}회`:`10번 중 최고 ${r.best}번 성공`)+(r.reached?' (목표 달성)':''))});
+ $('#pb').textContent=li.join('\n')}
+$$('.skill').forEach(initSkill);
+$$('[data-c]').forEach(c=>{c.checked=!!D.chk[c.dataset.c];c.onchange=()=>{D.chk[c.dataset.c]=c.checked;put()}});
+['num','name'].forEach(k=>{const e=$('#'+k);e.value=P[k]||'';e.oninput=()=>{P[k]=e.value.trim();save(NAMEKEY,P);paper()}});
+let url;$('#vf').onchange=e=>{const f=e.target.files[0];if(!f)return;const v=$('#vv'),m=$('#vm');if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(f);v.hidden=false;
+ const mb=(f.size/1048576).toFixed(1);m.className='msg';m.textContent=`영상 크기 ${mb}MB`;
+ v.onloadedmetadata=()=>{if(isFinite(v.duration)){const s=Math.round(v.duration);m.textContent=`길이 ${s>=60?Math.floor(s/60)+'분 ':''}${s%60}초, 크기 ${mb}MB. 재생해서 켄다마와 공이 잘 보이는지 확인하세요.`}};
+ v.onerror=()=>{m.className='msg bad';m.textContent='이 영상은 여기서 재생되지 않습니다. 갤러리에서 확인한 뒤 올려 주세요.'};v.src=url};
+async function copy(el,label){const m=$('#cm');let ok=false;const t=el.textContent;
+ try{await navigator.clipboard.writeText(t);ok=true}catch(e){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();try{ok=document.execCommand('copy')}catch(_){}a.remove()}
+ m.className='msg '+(ok?'good':'bad');m.textContent=ok?`${label} 복사했습니다. 패들렛에 붙여 넣으세요.`:'복사되지 않았습니다. 글을 길게 눌러 직접 복사하세요.'}
+$('#ct').onclick=()=>copy($('#pt'),'제목을');$('#cb').onclick=()=>copy($('#pb'),'내용을');
+$('#rs').onclick=()=>{if(confirm('이 활동지의 기록과 이름을 모두 지울까요?')){try{localStorage.removeItem(KEY);localStorage.removeItem(NAMEKEY)}catch(e){}scrollTo(0,0);location.reload()}};
+paper();
+</script>
+</body></html>
